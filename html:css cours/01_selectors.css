@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+body{
+    font-family: 'Montserrat',sans-serif;
+    font-size: 15px;
+    line-height: 30px;
+
+}
+
+
+h1{
+    color:rgb(87, 15, 15); padding: 10px;
+}
+#header {
+border: 1px solid gray; background-color: rgb(218, 228, 225);
+}
+.html{
+  background: #e5d2d2;  border: 1px solid gray; padding: 10px; margin-bottom: 10px;
+}
+.card{
+color: #5c2e2e;
+}
+
